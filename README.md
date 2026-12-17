@@ -2,7 +2,7 @@
 
 **Infinity Rift**  ·  Multi-tenant platform for AI agents
 
-[Interactive demo](https://ethan-paulson-portfolio-infinityriftmetamultiverses-projects.vercel.app/projects/multi-tenant-platform) &nbsp; · &nbsp; [Walkthrough](https://ethan-paulson-portfolio-infinityriftmetamultiverses-projects.vercel.app/projects/multi-tenant-platform#v) &nbsp; · &nbsp; [Portfolio](https://ethan-paulson-portfolio-infinityriftmetamultiverses-projects.vercel.app)
+[Interactive demo](https://portfolio.infinityrift.com/projects/multi-tenant-platform) &nbsp; · &nbsp; [Walkthrough](https://portfolio.infinityrift.com/projects/multi-tenant-platform#v) &nbsp; · &nbsp; [Portfolio](https://portfolio.infinityrift.com)
 
 ![Compute utilization at the default setting](docs/preview.png)
 
@@ -39,4 +39,4 @@ node -e "console.table(require('./rules.js').run())"
 - [Verification matrix and release checklist](docs/verification.md)
 - [Confidentiality and security](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Release history](CHANGELOG.md)
 
-Built by [Ethan Paulson, MBA](https://www.linkedin.com/in/ethan-paulson-mba/) · [Infinity Rift](https://ethan-paulson-portfolio-infinityriftmetamultiverses-projects.vercel.app)
+Built by [Ethan Paulson, MBA](https://www.linkedin.com/in/ethan-paulson-mba/) · [Infinity Rift](https://portfolio.infinityrift.com)
