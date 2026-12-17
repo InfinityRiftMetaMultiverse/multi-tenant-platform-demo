@@ -1,0 +1,13 @@
+{
+  "name": "multi-tenant-platform-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Multi-tenant platform for AI agents",
+  "scripts": {
+    "test": "node --test",
+    "start": "npx --yes serve ."
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
